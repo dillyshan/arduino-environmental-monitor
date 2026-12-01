@@ -206,6 +206,34 @@ Saved: 6000,22.7,62.0,NORMAL
 
 The logger writes timestamped CSV files to the same folder as `serial_logger.py`. This allows automatic recording without manually copying measurements from Serial Monitor.
 
+## Hardware Demonstration
+
+The completed Arduino prototype was tested in Celsius mode,
+Fahrenheit mode, and high-temperature warning mode.
+
+### Normal Operation — Celsius
+
+![Normal operation in Celsius](images/hardware_normal_operation_celsius.jpg)
+
+The LCD displays real-time temperature and humidity readings
+in Celsius. The warning LED and buzzer remain OFF below 26°C.
+
+### Normal Operation — Fahrenheit
+
+![Normal operation in Fahrenheit](images/hardware_normal_operation_fahrenheit.jpg)
+
+Pressing the pushbutton switches the LCD temperature display
+from Celsius to Fahrenheit without changing the 26°C warning
+threshold.
+
+### High-Temperature Warning
+
+![High-temperature warning](images/hardware_warning_operation.jpg)
+
+When the measured temperature reaches 26°C, the system
+activates the red warning LED and continuous buzzer alarm.
+The LCD displays WARNING while monitoring continues.
+
 ## Experimental Results
 
 An **initial 70-second recording** captured **35 sensor measurements** at approximately two-second intervals. These plots document early sensor testing; they were collected before the final LCD, button, and buzzer integration.
