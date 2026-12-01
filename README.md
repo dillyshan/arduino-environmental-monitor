@@ -144,6 +144,28 @@ time_ms,temperature_c,humidity_pct,status
 
 These are illustrative readings; the final firmware prints temperature and humidity with one decimal place. An invalid sensor measurement is recorded using `NaN` and the `SENSOR_ERROR` status.
 
+### Final Integrated System Dataset
+
+After completing the LCD, Celsius/Fahrenheit button, LED,
+and buzzer integration, a final data logging test was performed.
+
+The Arduino successfully transmitted temperature, humidity,
+and system status measurements every 2 seconds to the
+Python serial logger.
+
+During the recorded test:
+- Temperature remained approximately 21.3–21.4°C.
+- Relative humidity was approximately 53%.
+- The system remained in NORMAL status.
+- The Python logger successfully saved the measurements
+  into a CSV file.
+
+**[View Final System Dataset](data/final_system_readings.csv)**
+
+This test verified that the Python data logger continued
+working with the completed Arduino firmware.
+
+
 ### Manual Data Collection
 
 During initial development, readings were copied from Arduino Serial Monitor and saved to a CSV file. This initial dataset contains **35 measurements collected over approximately 70 seconds**.
